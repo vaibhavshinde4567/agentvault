@@ -1,15 +1,31 @@
+# Dependencies and build output
 node_modules/
 dist/
+
+# Local application data and databases
 data/
 *.db
 *.db-wal
 *.db-shm
-.env
-.env.local
-.env.*.local
+
+# Environment files: allow only the committed, credential-free template
+.env*
+!.env.example
+
+# Credentials, certificates, and local secret stores
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python and local tooling
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
 .venv/
 .playwright-cli/
+
+# OS/editor files
 .DS_Store
